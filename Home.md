@@ -10,3 +10,5 @@ Things that may help you:
 * The players turn is in both files app.js and logica.js
 
 If i´m wrong in something pls tell me.
+
+<!--- The logic must get better --->
